@@ -19,3 +19,4 @@ I'm going to show you how to configure it and how it works. Okay
 
 # Documents
 
+1. [Key pair management](https://github.com/yahyaoo/Spring-Security-oauth2/wiki/Custom-Kepair)
